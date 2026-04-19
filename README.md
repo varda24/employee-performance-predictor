@@ -68,11 +68,11 @@ cd employee-performance-predictor
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+---
 
-
-▶️ Run
+## ▶️ Run
 python main.py
 streamlit run app.py
-
-👩‍💻 Author
+---
+## 👩‍💻 Author
 **Varda Kunde**
