@@ -1,0 +1,1 @@
+This folder stores model outputs such as predictions, logs, and reports.
