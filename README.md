@@ -62,7 +62,7 @@ Employee-Performance-Predictor/
 
 ## ⚙️ Installation
 
-git clone https://github.com/YOUR_USERNAME/employee-performance-predictor.git
+git clone https://github.com/varda24/employee-performance-predictor.git
 cd employee-performance-predictor
 python -m venv venv
 venv\Scripts\activate
