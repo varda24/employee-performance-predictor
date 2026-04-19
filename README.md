@@ -62,17 +62,21 @@ Employee-Performance-Predictor/
 
 ## ⚙️ Installation
 
-```bash
 git clone https://github.com/YOUR_USERNAME/employee-performance-predictor.git
 cd employee-performance-predictor
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+
 ---
 
 ## ▶️ Run
+
 python main.py
 streamlit run app.py
 ---
+
 ## 👩‍💻 Author
 **Varda Kunde**
+
+---
